@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.2.0"
+  version: "5.5.5"
   python_check_max: "3.14"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/j/jupyterhub/jupyterhub-${{ version }}.tar.gz
-  sha256: 9b610f59dab1d53ffab52c7f3905d43a4582ced7724ac27f67882be60131d5d7
+  sha256: ce6b769b13a956684ad8908d6a297c617a51f4ec7f52a24a76b4672295bec689
 
 build:
   number: 0
@@ -37,13 +37,11 @@ outputs:
         - setuptools-scm
       run:
         - __${{ noarch_platform }}
-        - aiodns
-        - aiohttp
         - alembic >=1.4
         - certipy >=0.1.2
         - idna
         - jinja2 >=2.11.0
-        - jupyter_events >=0.11.0
+        - jupyter_events
         - oauthlib >=3.0
         - packaging
         - prometheus_client >=0.5.0
@@ -52,8 +50,8 @@ outputs:
         - python-dateutil
         - requests
         - sqlalchemy >=1.4.1
-        - tornado >=6.5
-        - traitlets >=5.4
+        - tornado >=5.1
+        - traitlets >=4.3.2
         - if: noarch_platform == "unix"
           then:
             - pamela
@@ -125,6 +123,7 @@ outputs:
         - configurable-http-proxy >=4
         - nodejs >=12
         - psutil # undeclared extra, used preferentially for logging
+        - pycurl # undeclared extra, used preferentially for performance
     tests:
       - python:
           imports: jupyterhub
