@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.2.0"
+  version: "6.3.0"
   python_check_max: "3.14"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/j/jupyterhub/jupyterhub-${{ version }}.tar.gz
-  sha256: 9b610f59dab1d53ffab52c7f3905d43a4582ced7724ac27f67882be60131d5d7
+  sha256: 0cdca2d0acfe39c8f957d6a8b5c709b2d9e9706d3a38dedcbaab65dde55a3522
 
 build:
   number: 0
