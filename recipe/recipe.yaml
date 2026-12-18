@@ -14,7 +14,7 @@ source:
   sha256: 0cdca2d0acfe39c8f957d6a8b5c709b2d9e9706d3a38dedcbaab65dde55a3522
 
 build:
-  number: 0
+  number: 1
   noarch: python
 
 outputs:
@@ -44,10 +44,11 @@ outputs:
         - idna
         - jinja2 >=2.11.0
         - jupyter_events >=0.11.0
-        - oauthlib >=3.0
+        - oauthlib >=3.2.2
         - packaging
         - prometheus_client >=0.5.0
         - pydantic >=2
+        - pyjwt >=2
         - python >=${{ python_min }}
         - python-dateutil
         - requests
