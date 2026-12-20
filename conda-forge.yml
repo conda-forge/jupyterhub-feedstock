@@ -1,8 +1,8 @@
 bot:
   automerge: true
-  inspection: hint-grayskull
+  inspection: hint
 conda_build:
-  pkg_format: "2"
+  pkg_format: '2'
 conda_build_tool: rattler-build
 conda_forge_output_validation: true
 conda_install_tool: pixi
@@ -10,5 +10,5 @@ github:
   branch_name: main
   tooling_branch_name: main
 noarch_platforms:
-  - linux_64
-  - win_64
+- linux_64
+- win_64
